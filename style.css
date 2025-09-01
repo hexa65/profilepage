@@ -1,0 +1,25 @@
+.rounded-circle {
+    width: 100px;
+}
+
+  footer {
+   
+   background-color: black;
+ 
+    color: white;
+}
+
+
+i:hover {
+    color: white;
+}
+
+body {
+    background-color: rgba(245, 245, 245, 0.322);
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.ziy {
+    background-color: rgb(202, 138, 54);
+}
